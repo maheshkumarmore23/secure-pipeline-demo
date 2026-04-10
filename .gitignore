@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+
+# Logs and databases
+*.log
+*.db
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# IDE files
+.idea/
+
+# ZAP output
+report*.html
+
+# Test outputs
+test/e2e/screenshots/
+test/e2e/videos/
+
+# Environment files (sensitive)
+.env
+.env.local
+
+# Snyk cache
+.dccache
+
+# Build & coverage
+coverage/
+dist/
